@@ -1,1 +1,3 @@
 GET http://localhost:5000/galinaceos
+
+GET http://localhost:5000/avicola
