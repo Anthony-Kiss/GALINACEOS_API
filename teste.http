@@ -1,0 +1,30 @@
+
+GET [http://127.0.0.1:5000/galinaceos]
+###
+
+GET [http://127.0.0.1:5000/avicola]
+###
+
+GET [http://127.0.0.1:5000/avicola/1]
+###
+
+POST [http://127.0.0.1:5000/avicola]
+
+{
+"nome": "Avicola Boa Vista",
+"tipo": "Postura",
+"capacidade": 5000
+}
+###
+
+PUT [http://127.0.0.1:5000/avicola/1]
+Content-Type: application/json
+
+{
+"nome": "Avicola Boa Vista Atualizada",
+"tipo": "Corte",
+"capacidade": 8000
+}
+###
+
+DELETE [http://127.0.0.1:5000/avicola/1]
